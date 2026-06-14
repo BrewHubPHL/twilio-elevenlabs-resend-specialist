@@ -13,3 +13,9 @@ Navigation for `twilio-elevenlabs-resend-specialist`.
 
 - `nextjs-specialist` — CSP, Route Handler proxies
 - `supabase-specialist` — opt-out RPCs, usage counters
+
+## Operating principles
+
+The fleet-wide philosophy (zero-trust the client, fail closed, idempotency on the money
+path, etc.) lives in [PRINCIPLES.md](PRINCIPLES.md). Apply it on top of the domain
+patterns in this repo.

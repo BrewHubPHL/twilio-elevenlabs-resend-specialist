@@ -5,7 +5,7 @@
 
 ## Single helper contract
 
-One `sendTransactionalEmail` shape shared across runtimes (Next.js, Netlify Functions, Edge). Parameters:
+One `sendTransactionalEmail` shape shared across runtimes (Next.js server, Lambda-shape API handlers, Deno / Supabase Edge). Parameters:
 
 | Field | Notes |
 |-------|-------|
